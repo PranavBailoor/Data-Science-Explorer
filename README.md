@@ -1,5 +1,8 @@
 # Data Science Explorer
 
+## Demo Video
+https://drive.google.com/file/d/1qVrB8R5GI9RsEeUBQXrdaHnVmuqoc2r4/view?usp=sharing
+
 ## Project Description
 
 Data Science Explorer is an interactive data analysis application built with Python and Gradio. It allows users to upload their own CSV datasets and explore, visualize, analyze, and clean their data through a simple graphical user interface.
